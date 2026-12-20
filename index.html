@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       HEERA HARDWARE — showroom website
+       Styles:    css/styles.css   (palette and type tokens live in :root)
+       Config:    js/config.js     (SITE_CONFIG — phone/WhatsApp placeholders)
+       Data:      js/data.js       (customer reviews + milestone awards)
+       Behaviour: js/main.js
+       Photos:    swap the inline .img-slot figures for real images.
+       ============================================================ -->
+  <title>Heera Hardware | Tiles, Bath, Kitchens &amp; Hardware in Hosapete — Since 1983</title>
+  <meta name="description" content="Since 1983, Heera Hardware in Hosapete has supplied tiles, bathroom fittings, modular kitchens, paints and door hardware for residential and commercial projects — homes, offices, shops, hotels, builders and contractors.">
+  <meta name="author" content="Heera Hardware">
+  <meta name="theme-color" content="#0d0d0e">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / social sharing. Replace the placeholder domain and image with the live URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Heera Hardware">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Heera Hardware | Tiles, Bath, Kitchens &amp; Hardware in Hosapete — Since 1983">
+  <meta property="og:description" content="Serving residential and commercial projects since 1983. Explore tiles, bathroom fittings, modular kitchens, paints and door hardware at our Hosapete showrooms.">
+  <meta property="og:url" content="https://www.heerahardware.in/">
+  <meta property="og:image" content="https://www.heerahardware.in/og-heera-hardware.jpg">
+  <meta property="og:image:alt" content="Heera Hardware showroom in Hosapete — tiles, bath, kitchens, paints and door hardware since 1983">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Heera Hardware | Since 1983 | Hosapete">
+  <meta name="twitter:description" content="Tiles, bathroom fittings, modular kitchens, paints and door hardware for residential and commercial projects across Hosapete.">
+  <meta name="twitter:image" content="https://www.heerahardware.in/og-heera-hardware.jpg">
+
+  <!-- Fonts: Playfair Display (headings), Inter (body), Plus Jakarta Sans (labels/buttons) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Site-wide configuration. PHONE/WHATSAPP NUMBERS ARE PLACEHOLDERS: edit js/config.js only. -->
+  <script src="js/config.js"></script>
+
+  <!-- LocalBusiness structured data (placeholder phone / URL values mirror SITE_CONFIG) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://www.heerahardware.in/#showroom",
+    "name": "Heera Hardware",
+    "description": "Tiles, bathroom fittings, modular kitchens, paints, plumbing and door hardware showroom in Hosapete, Karnataka. Serving residential and commercial projects — homes, offices, shops, hotels, builders and contractors — since 1983.",
+    "url": "https://www.heerahardware.in/",
+    "image": "https://www.heerahardware.in/og-heera-hardware.jpg",
+    "telephone": "+91-90000-00000",
+    "email": "hello@heerahardware.in",
+    "priceRange": "₹₹",
+    "foundingDate": "1983",
+    "slogan": "Quality that builds spaces.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Station Road",
+      "addressLocality": "Hosapete",
+      "addressRegion": "Karnataka",
+      "postalCode": "583201",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 15.2697, "longitude": 76.3872 },
+    "areaServed": [
+      { "@type": "City", "name": "Hosapete" },
+      { "@type": "AdministrativeArea", "name": "Vijayanagara District" },
+      { "@type": "State", "name": "Karnataka" }
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:30",
+      "closes": "20:00"
+    }],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "3.6", "bestRating": "5", "reviewCount": "20" },
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Tiles and surface finishes" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Bathroom fittings and sanitaryware" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Modular kitchens" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Paints and wall finishes" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Door locks and handles" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pipes, fittings and water tanks" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Inline SVG icon sprite (kept out of the layout) -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.2s7-5.35 7-11.2a7 7 0 1 0-14 0c0 5.85 7 11.2 7 11.2Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.8 9 3.3c.5-.1.9.2 1 .6l.9 3c.1.4 0 .7-.3 1L9.2 9.2a12 12 0 0 0 5.6 5.6l1.3-1.4c.3-.3.6-.4 1-.3l3 .9c.4.1.7.5.6 1l-.5 2.4c-.1.6-.6 1-1.2 1C10.7 18.5 5.5 13.3 5.6 5c0-.6.5-1.1 1-1.2Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.4 11.7a8.4 8.4 0 0 1-12.3 7.5L4.2 20.3l1.2-4A8.4 8.4 0 1 1 20.4 11.7Z"/><path d="M9.5 8.3c.2-.4.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.1.2-.2.4 0 .7.5.9 1.3 1.7 2.2 2.2.3.2.5.2.7 0l.6-.6c.2-.2.4-.2.7-.1l1.7.8c.3.1.4.3.4.5 0 .8-.6 1.5-1.2 1.8-.6.2-1.4.3-2.2.1-1.1-.2-2.6-.8-4-2-1.6-1.4-2.6-3-3-4.2-.3-.9-.2-1.8.1-2.4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-7.2h2.5l.4-2.9H14V9.1c0-.8.3-1.4 1.5-1.4h1.5V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8.5v2.9h2.6V21"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="3.2" y="6" width="17.6" height="12" rx="3.5"/><path d="M10.4 9.4 15 12l-4.6 2.6Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       0. STICKY HEADER
+       ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Heera Hardware — back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>HEERA HARDWARE</strong>
+          <span class="brand-sub">Tiles · Bath · Kitchens · Since 1983</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about-us" class="is-active">About</a>
+        <a href="#our-story">Story</a>
+        <a href="#why-visit">Why Visit</a>
+        <a href="#products">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-gold header-cta" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like some help with my project.">WhatsApp us <span class="arr" aria-hidden="true">↗</span></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <nav aria-label="Mobile navigation">
+        <a href="#about-us">About <span>01</span></a>
+        <a href="#our-story">Story <span>02</span></a>
+        <a href="#why-visit">Why Visit <span>03</span></a>
+        <a href="#products">Products <span>04</span></a>
+        <a href="#reviews">Reviews <span>05</span></a>
+        <a href="#milestones">Milestones <span>06</span></a>
+        <a href="#contact">Contact <span>07</span></a>
+      </nav>
+      <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like some help with my project.">WhatsApp us <span class="arr" aria-hidden="true">↗</span></a>
+      <p class="mobile-menu-foot"><strong>Hosapete</strong> · Mon–Sat, 9:30 AM – 8:00 PM</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================
+         1. HERO — #about-us
+         ============================================================ -->
+    <section class="hero" id="about-us" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-meta reveal">
+          <span>About us</span>
+          <span>Since 1983</span>
+        </div>
+
+        <!-- HERO HEADLINE: edit the text inside this single h1 whenever you like. -->
+        <h1 class="hero-title reveal" id="hero-heading" style="--delay:.06s">Quality that <em>builds spaces.</em></h1>
+
+        <div class="hero-stage reveal" style="--delay:.14s">
+          <!-- PHOTO SLOT: replace the inline SVG inside this figure with your storefront photo.
+               Suggested: exterior of the Heera Hardware showroom, straight-on or slight angle, landscape 7:2 (e.g. 2100 × 600 px). -->
+          <figure class="img-slot hero-visual" data-label="Storefront photo">
+            <svg viewBox="0 0 1400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="hfSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1d20"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient>
+                <linearGradient id="hfWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e8c1"/><stop offset=".55" stop-color="#c9a24b"/><stop offset="1" stop-color="#6d5021"/></linearGradient>
+                <linearGradient id="hfGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4246"/><stop offset="1" stop-color="#121516"/></linearGradient>
+                <linearGradient id="hfGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b6626"/><stop offset=".5" stop-color="#f1e3b8"/><stop offset="1" stop-color="#8b6626"/></linearGradient>
+                <radialGradient id="hfLamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b5" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9b5" stop-opacity="0"/></radialGradient>
+                <linearGradient id="hfReflect" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a24b" stop-opacity=".3"/><stop offset="1" stop-color="#c9a24b" stop-opacity="0"/></linearGradient>
+              </defs>
+
+              <!-- sky + warm evening glow -->
+              <rect width="1400" height="400" fill="url(#hfSky)"/>
+              <circle cx="1130" cy="30" r="230" fill="url(#hfLamp)" opacity=".42"/>
+
+              <!-- neighbouring buildings -->
+              <path d="M0 126h116v274H0zM1262 102h138v298h-138z" fill="#131416"/>
+              <g fill="#c9a24b" opacity=".22">
+                <rect x="22" y="150" width="20" height="36"/><rect x="58" y="150" width="20" height="36"/><rect x="22" y="208" width="20" height="36"/><rect x="58" y="208" width="20" height="36"/>
+                <rect x="1290" y="132" width="22" height="40"/><rect x="1328" y="132" width="22" height="40"/><rect x="1362" y="132" width="22" height="40"/><rect x="1290" y="196" width="22" height="40"/><rect x="1328" y="196" width="22" height="40"/>
+              </g>
+
+              <!-- facade -->
+              <rect x="120" y="48" width="1160" height="296" fill="#17181a" stroke="#343638" stroke-width="1.5"/>
+              <rect x="120" y="48" width="1160" height="30" fill="#0f1011"/>
+              <path d="M120 78h1160" stroke="#c9a24b" stroke-opacity=".4"/>
+              <path d="M144 54v286M1256 54v286" stroke="#2d2f31"/>
+
+              <!-- main sign board -->
+              <rect x="452" y="58" width="496" height="86" rx="5" fill="#0c0c0d" stroke="#c9a24b" stroke-opacity=".62"/>
+              <rect x="460" y="66" width="480" height="70" rx="3" fill="none" stroke="#c9a24b" stroke-opacity=".2"/>
+              <text x="700" y="102" text-anchor="middle" fill="#f1e3b8" font-family="'Playfair Display', Georgia, serif" font-size="37" font-weight="700" letter-spacing="4">HEERA HARDWARE</text>
+              <text x="700" y="125" text-anchor="middle" fill="#c9a24b" font-family="'Inter', Arial, sans-serif" font-size="8.6" font-weight="600" letter-spacing="4.2">SINCE 1983 · TILES · BATH · KITCHENS · PAINTS · HARDWARE</text>
+
+              <!-- canopy + downlight pools -->
+              <rect x="164" y="164" width="1072" height="6" fill="url(#hfGold)" opacity=".9"/>
+              <g fill="url(#hfLamp)" opacity=".6">
+                <circle cx="305" cy="186" r="74"/><circle cx="565" cy="186" r="74"/><circle cx="825" cy="186" r="74"/><circle cx="1085" cy="186" r="74"/>
+              </g>
+
+              <!-- bay 1 · tiles & surfaces -->
+              <rect x="190" y="186" width="230" height="144" fill="#0f1011" stroke="#c9a24b" stroke-opacity=".42"/>
+              <g>
+                <rect x="197" y="193" width="40" height="37" fill="#c8b596"/><rect x="241" y="193" width="40" height="37" fill="#8c8274"/><rect x="285" y="193" width="40" height="37" fill="#d9cdb9"/><rect x="329" y="193" width="40" height="37" fill="#6f6961"/><rect x="373" y="193" width="40" height="37" fill="#bfa77e"/>
+                <rect x="197" y="234" width="40" height="37" fill="#7c7469"/><rect x="241" y="234" width="40" height="37" fill="#d4c8b3"/><rect x="285" y="234" width="40" height="37" fill="#9a8b77"/><rect x="329" y="234" width="40" height="37" fill="#cbb993"/><rect x="373" y="234" width="40" height="37" fill="#80756a"/>
+                <rect x="197" y="275" width="40" height="37" fill="#d8cbb4"/><rect x="241" y="275" width="40" height="37" fill="#a58e6c"/><rect x="285" y="275" width="40" height="37" fill="#776f65"/><rect x="329" y="275" width="40" height="37" fill="#cdbb9e"/><rect x="373" y="275" width="40" height="37" fill="#958671"/>
+                <path d="M197 193l80 74M285 193l-40 37M373 234l40 37" stroke="#fff8e8" stroke-opacity=".2" stroke-width="1.5"/>
+              </g>
+
+              <!-- bay 2 · bath -->
+              <rect x="450" y="186" width="230" height="144" fill="#131517" stroke="#c9a24b" stroke-opacity=".42"/>
+              <rect x="474" y="194" width="182" height="126" fill="url(#hfWarm)" opacity=".6"/>
+              <circle cx="492" cy="236" r="22" fill="url(#hfLamp)"/><circle cx="638" cy="236" r="22" fill="url(#hfLamp)"/>
+              <circle cx="492" cy="236" r="4.5" fill="#ffe9b5"/><circle cx="638" cy="236" r="4.5" fill="#ffe9b5"/>
+              <circle cx="565" cy="236" r="30" fill="url(#hfGlass)" stroke="#f1e3b8" stroke-opacity=".7" stroke-width="2"/>
+              <path d="M546 250c10-14 22-24 38-34" stroke="#f1e3b8" stroke-opacity=".35" stroke-width="2" fill="none"/>
+              <rect x="480" y="292" width="170" height="28" fill="#e9dcc4"/>
+              <path d="M530 292c0 12 14 18 35 18s35-6 35-18Z" fill="#f8f1e3" stroke="#c9bca5"/>
+              <path d="M565 288v-22c0-7 5-12 12-12h9" fill="none" stroke="#d8b25c" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="549" cy="286" r="3.5" fill="#d8b25c"/><circle cx="581" cy="286" r="3.5" fill="#d8b25c"/>
+              <path d="M475 315h180" stroke="#3c2f1a" stroke-opacity=".5" stroke-width="2"/>
+
+              <!-- bay 3 · modular kitchen -->
+              <rect x="710" y="186" width="230" height="144" fill="#171917" stroke="#c9a24b" stroke-opacity=".42"/>
+              <g fill="#65725f">
+                <rect x="724" y="194" width="48" height="46"/><rect x="775" y="194" width="48" height="46"/><rect x="826" y="194" width="48" height="46"/><rect x="877" y="194" width="50" height="46"/>
+              </g>
+              <g stroke="#1b211a" stroke-opacity=".7"><path d="M775 194v46M826 194v46M877 194v46M724 194h203v46h-203z" fill="none"/></g>
+              <rect x="724" y="242" width="203" height="24" fill="#252823"/>
+              <path d="M724 257h203" stroke="#ffe2a1" stroke-width="2.5"/>
+              <rect x="718" y="268" width="215" height="6" fill="#d9d0bb"/>
+              <g fill="#4d5949">
+                <rect x="724" y="274" width="48" height="48"/><rect x="775" y="274" width="48" height="48"/><rect x="826" y="274" width="48" height="48"/><rect x="877" y="274" width="50" height="48"/>
+              </g>
+              <g stroke="#c9a24b" stroke-width="2"><path d="M742 283h12M793 283h12M844 283h12M895 283h14"/></g>
+              <path d="M734 194v46M740 274v48" stroke="#fff" stroke-opacity=".1"/>
+
+              <!-- bay 4 · paints + door hardware -->
+              <rect x="970" y="186" width="230" height="144" fill="#141415" stroke="#c9a24b" stroke-opacity=".42"/>
+              <g>
+                <rect x="982" y="194" width="16" height="128" fill="#b6593d"/><rect x="1001" y="194" width="16" height="128" fill="#6c7854"/><rect x="1020" y="194" width="16" height="128" fill="#d9b36c"/><rect x="1039" y="194" width="16" height="128" fill="#33494a"/><rect x="1058" y="194" width="16" height="128" fill="#8f6d5a"/>
+                <rect x="982" y="308" width="92" height="14" fill="#0e0f10" opacity=".55"/>
+              </g>
+              <rect x="1082" y="194" width="104" height="128" fill="#252320" stroke="#3d3a34"/>
+              <rect x="1092" y="204" width="84" height="108" fill="#302d28"/>
+              <path d="M1110 204v108" stroke="#c9a24b" stroke-opacity=".18"/>
+              <circle cx="1150" cy="248" r="10" fill="#c9a24b" stroke="#f1e3b8" stroke-opacity=".5"/>
+              <circle cx="1150" cy="248" r="3.5" fill="#2a200e"/>
+              <path d="M1150 248h-32c-6 0-10 4-10 9" fill="none" stroke="#e0bd6c" stroke-width="5" stroke-linecap="round"/>
+
+              <!-- plinth, pavement + warm reflections -->
+              <rect x="150" y="336" width="1100" height="8" fill="#242628"/>
+              <path d="M150 336h1100" stroke="#c9a24b" stroke-opacity=".35"/>
+              <rect y="347" width="1400" height="53" fill="#0a0a0b"/>
+              <g opacity=".8">
+                <rect x="198" y="347" width="214" height="50" fill="url(#hfReflect)"/>
+                <rect x="458" y="347" width="214" height="50" fill="url(#hfReflect)"/>
+                <rect x="718" y="347" width="214" height="50" fill="url(#hfReflect)"/>
+                <rect x="978" y="347" width="214" height="50" fill="url(#hfReflect)"/>
+              </g>
+              <path d="M0 366h1400M0 386h1400" stroke="#c9a24b" stroke-opacity=".1"/>
+            </svg>
+            <span class="hero-badge">Our showroom</span>
+            <figcaption class="slot-note">Storefront photo · 7:2</figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-strip">
+          <div class="hero-intro reveal">
+            <p><strong>Since 1983</strong>, Heera Hardware has helped shape homes, offices and shops across Hosapete — with tiles, bathroom fittings, modular kitchens, paints and door hardware under one roof, for residential and commercial projects alike.</p>
+            <p class="ideal-for"><span>Ideal for:</span> Homes · Offices · Shops · Hotels · Builders &amp; Contractors</p>
+          </div>
+
+          <div class="hero-stat reveal" style="--delay:.08s">
+            <span class="stat-num" data-count-years>43</span>
+            <span class="stat-unit">years</span>
+            <span class="stat-caption">of Heera Hardware</span>
+          </div>
+
+          <a class="btn btn-outline hero-cta reveal" style="--delay:.16s" href="#our-story">Read our story <span class="arr arr--down" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. OUR STORY — #our-story
+         ============================================================ -->
+    <section class="section story" id="our-story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="story-grid">
+
+          <!-- Photo collage: card comes first on mobile, these photos follow it -->
+          <div class="story-visual reveal">
+            <!-- PHOTO SLOT: replace this portrait tile-wall illustration with a showroom interior photo.
+                 Suggested: display wall of tiles and finishes, portrait 4:5 (e.g. 960 × 1200 px). -->
+            <figure class="img-slot story-main" data-label="Showroom tile display">
+              <svg viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="smBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2022"/><stop offset="1" stop-color="#0d0e0f"/></linearGradient>
+                  <linearGradient id="smBeige" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eadcc2"/><stop offset="1" stop-color="#b59b74"/></linearGradient>
+                  <linearGradient id="smChar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35383b"/><stop offset="1" stop-color="#1b1d1f"/></linearGradient>
+                  <linearGradient id="smTerra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b86a4a"/><stop offset="1" stop-color="#7d422b"/></linearGradient>
+                  <linearGradient id="smMarble" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7e1d6"/><stop offset="1" stop-color="#b9b3a8"/></linearGradient>
+                  <linearGradient id="smSage" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a8873"/><stop offset="1" stop-color="#4f5d4d"/></linearGradient>
+                  <linearGradient id="smWood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b6c40"/><stop offset=".5" stop-color="#bf8b57"/><stop offset="1" stop-color="#7d5432"/></linearGradient>
+                  <linearGradient id="smGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a24b"/><stop offset=".5" stop-color="#f1e3b8"/><stop offset="1" stop-color="#a17b34"/></linearGradient>
+                  <pattern id="smLattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 2 26 14 14 26 2 14Z" fill="none" stroke="#c9a24b" stroke-opacity=".5"/></pattern>
+                  <pattern id="smFlute" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M7 0v126" stroke="#6d5f49" stroke-opacity=".28"/></pattern>
+                  <radialGradient id="smGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9b5" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b5" stop-opacity="0"/></radialGradient>
+                </defs>
+                <rect width="480" height="600" fill="url(#smBg)"/>
+                <circle cx="410" cy="86" r="170" fill="url(#smGlow)" opacity=".55"/>
+                <rect x="34" y="40" width="412" height="432" rx="5" fill="#1c1e20" stroke="#c9a24b" stroke-opacity=".45"/>
+                <rect x="44" y="50" width="392" height="412" rx="2" fill="none" stroke="#c9a24b" stroke-opacity=".16"/>
+
+                <!-- 3 × 3 tile wall -->
+                <rect x="54" y="60" width="122" height="122" fill="url(#smBeige)"/>
+                <path d="M62 60l114 122M116 60l58 62M60 132l70 48" stroke="#fff" stroke-opacity=".28" stroke-width="2" fill="none"/>
+                <rect x="179" y="60" width="122" height="122" fill="#1e2022"/>
+                <rect x="179" y="60" width="122" height="122" fill="url(#smLattice)"/>
+                <rect x="304" y="60" width="122" height="122" fill="url(#smTerra)"/>
+                <path d="M310 84c30 6 54 24 72 52M330 160c22-26 46-42 82-50" stroke="#f5d2bb" stroke-opacity=".3" stroke-width="2" fill="none"/>
+
+                <rect x="54" y="185" width="122" height="122" fill="#ded3bf"/>
+                <rect x="54" y="185" width="122" height="122" fill="url(#smFlute)"/>
+                <rect x="179" y="185" width="122" height="122" fill="url(#smMarble)"/>
+                <path d="M186 254c26-20 42-6 66-26s36-16 44-28M196 302c22-32 52-22 68-48" stroke="#7f7a72" stroke-opacity=".42" stroke-width="2.2" fill="none"/>
+                <rect x="304" y="185" width="122" height="122" fill="url(#smSage)"/>
+                <path d="M358 186c-18 32-18 74 0 120M372 186c22 28 24 76 0 120" stroke="#c9d4c0" stroke-opacity=".28" stroke-width="2" fill="none"/>
+
+                <rect x="54" y="310" width="122" height="122" fill="url(#smWood)"/>
+                <path d="M66 310v122M80 310v122M95 310v122M109 310v122M124 310v122M138 310v122M152 310v122M166 310v122" stroke="#3f2917" stroke-opacity=".42"/>
+                <rect x="179" y="310" width="122" height="122" fill="url(#smChar)"/>
+                <path d="M184 426l56-112 56 112M184 314l56 112 56-112M240 314v112" stroke="#c9a24b" stroke-opacity=".45" stroke-width="1.6" fill="none"/>
+                <circle cx="240" cy="370" r="14" fill="none" stroke="#f1e3b8" stroke-opacity=".55"/>
+                <rect x="304" y="310" width="122" height="122" fill="#2a2e30"/>
+                <path d="M310 340c32 14 64 14 110 0M310 374c32 14 64 14 110 0M310 406c32 14 64 14 110 0" stroke="#c9a24b" stroke-opacity=".28" stroke-width="1.5" fill="none"/>
+
+                <!-- floor, bench + plant -->
+                <rect x="0" y="502" width="480" height="98" fill="#0c0d0e"/>
+                <path d="M20 502h440" stroke="#c9a24b" stroke-opacity=".5"/>
+                <rect x="28" y="476" width="424" height="8" fill="#232527"/>
+                <path d="M52 510h120M300 512h128" stroke="#c9a24b" stroke-opacity=".14" stroke-width="2"/>
+                <path d="M54 462h54l-8 46H62Z" fill="#24201b" stroke="#c9a24b" stroke-opacity=".4"/>
+                <path d="M81 462c-4-38 8-66 30-90M81 462c-14-26-28-42-46-50M81 462c14-30 30-44 56-48M88 412c10-18 4-36-2-48M66 438c-12-6-22-4-30 2M104 426c10-14 22-18 34-18" fill="none" stroke="#7b8a72" stroke-width="3" stroke-linecap="round"/>
+                <g fill="#56664f"><ellipse cx="111" cy="366" rx="11" ry="5" transform="rotate(-35 111 366)"/><ellipse cx="54" cy="424" rx="12" ry="5" transform="rotate(24 54 424)"/><ellipse cx="137" cy="408" rx="12" ry="5" transform="rotate(-22 137 408)"/><ellipse cx="122" cy="398" rx="11" ry="5" transform="rotate(48 122 398)"/></g>
+              </svg>
+              <figcaption class="slot-note">Showroom display · 4:5</figcaption>
+            </figure>
+
+            <div class="story-block" aria-hidden="true"></div>
+
+            <!-- PHOTO SLOT: replace this smaller illustration with a detail photo of a basin, tap or countertop.
+                 Suggested: close-up bathroom vanity detail, landscape 4:3 (e.g. 800 × 600 px). -->
+            <div class="story-small-frame">
+              <figure class="img-slot" data-label="Bath detail photo" role="img" aria-label="Brass tap and basin detail on a stone counter">
+                <svg viewBox="0 0 480 378" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="sdBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272a"/><stop offset="1" stop-color="#111314"/></linearGradient>
+                    <linearGradient id="sdMirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e484d"/><stop offset="1" stop-color="#171b1d"/></linearGradient>
+                    <linearGradient id="sdStone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3d8c4"/><stop offset="1" stop-color="#b5a88f"/></linearGradient>
+                    <linearGradient id="sdBrass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2b6"/><stop offset=".55" stop-color="#c9a24b"/><stop offset="1" stop-color="#7f5c21"/></linearGradient>
+                    <radialGradient id="sdGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe8b2" stop-opacity=".75"/><stop offset="1" stop-color="#ffe8b2" stop-opacity="0"/></radialGradient>
+                  </defs>
+                  <rect width="480" height="378" fill="url(#sdBg)"/>
+                  <rect x="28" y="18" width="424" height="246" fill="#1b1e20" stroke="#34383a"/>
+                  <path d="M18 252h444" stroke="#c9a24b" stroke-opacity=".3"/>
+                  <!-- arch mirror -->
+                  <path d="M166 258V128c0-44 32-76 74-76s74 32 74 76v130Z" fill="url(#sdMirror)" stroke="#c9a24b" stroke-opacity=".65" stroke-width="2"/>
+                  <path d="M182 250V130c0-36 25-61 58-61s58 25 58 61v120" fill="none" stroke="#f1e3b8" stroke-opacity=".18"/>
+                  <path d="M198 230c22-44 48-72 92-98M212 248c26-38 54-62 82-88" stroke="#f1e3b8" stroke-opacity=".14" stroke-width="3" fill="none"/>
+                  <!-- wall lights -->
+                  <circle cx="112" cy="134" r="38" fill="url(#sdGlow)"/><circle cx="368" cy="134" r="38" fill="url(#sdGlow)"/>
+                  <circle cx="112" cy="134" r="6" fill="#ffe8b2"/><circle cx="368" cy="134" r="6" fill="#ffe8b2"/>
+                  <!-- counter + cabinet -->
+                  <rect x="0" y="258" width="480" height="28" fill="url(#sdStone)"/>
+                  <rect x="0" y="286" width="480" height="92" fill="#221e19"/>
+                  <path d="M118 286v92M242 286v92M362 286v92" stroke="#0f0d0a" stroke-opacity=".7" stroke-width="3"/>
+                  <path d="M32 286v92M450 286v92" stroke="#c9a24b" stroke-opacity=".2"/>
+                  <!-- vessel basin -->
+                  <path d="M178 258h128c-2 28-30 42-64 42s-62-14-64-42Z" fill="#f2eadc" stroke="#c3b59d" stroke-width="1.5"/>
+                  <ellipse cx="242" cy="260" rx="62" ry="9" fill="#d9cdb8"/>
+                  <ellipse cx="242" cy="262" rx="44" ry="5" fill="#b9ac95"/>
+                  <circle cx="242" cy="262" r="3.5" fill="#6c6252"/>
+                  <!-- brass tap -->
+                  <path d="M242 250V188c0-14 10-24 24-24h24" fill="none" stroke="url(#sdBrass)" stroke-width="9" stroke-linecap="round"/>
+                  <path d="M290 164v20" stroke="url(#sdBrass)" stroke-width="9" stroke-linecap="round"/>
+                  <circle cx="242" cy="196" r="13" fill="url(#sdBrass)"/><circle cx="242" cy="196" r="4" fill="#4d3715"/>
+                  <path d="M262 218h-40" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M298 222c2 10 0 18-4 26M306 226c2 8 0 16-2 20" stroke="#cfe2e6" stroke-opacity=".45" stroke-width="2" stroke-linecap="round" fill="none"/>
+                  <!-- accessories -->
+                  <rect x="391" y="214" width="20" height="44" rx="4" fill="#5e6b55"/><rect x="397" y="200" width="8" height="16" rx="2" fill="#c9a24b"/><path d="M401 200v-10h10" stroke="#c9a24b" stroke-width="3" fill="none" stroke-linecap="round"/>
+                  <rect x="418" y="228" width="16" height="30" rx="4" fill="#9a7a67"/><rect x="423" y="218" width="6" height="12" fill="#2c2b29"/>
+                  <rect x="54" y="234" width="38" height="24" rx="3" fill="#d8cdb8" opacity=".9"/>
+                </svg>
+              </figure>
+            </div>
+
+            <div class="story-stamp" aria-hidden="true">Est.<strong>1983</strong>Hosapete</div>
+          </div>
+
+          <div class="story-copy reveal" style="--delay:.1s">
+            <article class="story-card">
+              <span class="eyebrow">Since 1983</span>
+              <h2 class="h2" id="story-title"><span data-years>43</span> years of earning your trust</h2>
+              <p>Heera Hardware began in 1983 as a small hardware counter on Station Road. As Hosapete grew, so did we — adding tiles, bathroom fittings, modular kitchens and paints until the whole build could be planned under one roof. <strong>Since 1983, we have supplied homeowners, builders, architects, interior designers and commercial projects</strong> across Hosapete and the wider Vijayanagara district.</p>
+              <p>Today, our team helps you compare finishes, plan quantities and choose pieces that work together — for a single room, a full home, an office, a shop or a hotel. The tools have changed; the advice has not: know what fits before you buy.</p>
+
+              <ul class="story-points">
+                <li><span class="tick" aria-hidden="true">✓</span><span>One roof for tiles, bath, kitchens, paints, plumbing and door hardware</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span>A family-run team serving Hosapete since 1983</span></li>
+                <li><span class="tick" aria-hidden="true">✓</span><span>Residential and commercial supply — retail, bulk and project requirements</span></li>
+              </ul>
+
+              <p class="story-ideal"><span>Ideal for:</span> Homes · Offices · Shops · Hotels · Builders &amp; Contractors</p>
+
+              <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like some help choosing tiles for my project.">Get help choosing tiles <span class="arr" aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. VALUES + SHOWROOM GALLERY — #what-we-stand-for
+         ============================================================ -->
+    <section class="section values" id="what-we-stand-for" aria-labelledby="values-title">
+      <div class="container">
+        <div class="values-head reveal">
+          <span class="eyebrow">What we stand for</span>
+          <h2 class="h2" id="values-title">Know what fits <em>before you buy.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          <p class="kicker">A finish can look different on a phone screen, under shop lights and in your own space. Our job is to close that gap — with straight answers, side-by-side choices and options that respect your budget.</p>
+        </div>
+
+        <div class="values-rows">
+          <!-- 01 -->
+          <div class="value-row reveal">
+            <div class="value-text">
+              <span class="value-step">01 · Clarity</span>
+              <h3>Get clear, practical advice</h3>
+              <p>Tell us how the space will be used, your timeline and your budget. We translate finishes, sizes and technical details into plain language — so you can choose for your project with confidence, whether it is a single room, a shop fit-out or a full commercial build.</p>
+              <div class="value-meta"><span>Free in-store guidance</span><span>Quantity checks on request</span></div>
+            </div>
+            <div class="value-art" data-label="Clarity" aria-hidden="true">
+              <span class="value-num">01</span>
+            </div>
+          </div>
+
+          <!-- 02 -->
+          <div class="value-row value-row--flip reveal">
+            <div class="value-text">
+              <span class="value-step">02 · Choice</span>
+              <h3>Compare brands in one place</h3>
+              <p>See leading names side by side across tiles, bath, kitchens, paints and hardware. Check the finish in your hand, compare specifications and understand what each price includes before you commit — no showroom hopping, no guesswork.</p>
+              <div class="value-meta"><span>20+ trusted brands</span><span>Live samples &amp; catalogues</span></div>
+            </div>
+            <div class="value-art" data-label="Choice" aria-hidden="true">
+              <span class="value-num">02</span>
+            </div>
+          </div>
+
+          <!-- 03 -->
+          <div class="value-row reveal">
+            <div class="value-text">
+              <span class="value-step">03 · Value</span>
+              <h3>Find options within your budget</h3>
+              <p>Share a realistic budget and we will show you where to spend and where to save. From everyday essentials to premium statement pieces, we put together options that suit your project — without compromising on what matters most.</p>
+              <div class="value-meta"><span>Retail, bulk &amp; project pricing</span><span>Straight answers on lead times</span></div>
+            </div>
+            <div class="value-art" data-label="Value" aria-hidden="true">
+              <span class="value-num">03</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showroom polaroid gallery -->
+        <div class="gallery">
+          <div class="gallery-head reveal">
+            <div>
+              <span class="eyebrow">A look inside</span>
+              <h3>See the showroom for yourself</h3>
+            </div>
+            <p>Four counters, thousands of finishes — and a team that knows where everything is. Open Mon–Sat, 9:30 AM – 8:00 PM.</p>
+          </div>
+
+          <div class="polaroids reveal">
+            <!-- PHOTO SLOT: Wood Pallette display — laminate sample folders and wood-grain finishes. Square-ish 4:5 crop. -->
+            <figure class="polaroid">
+              <div class="img-slot polaroid-photo p1" data-label="Wood Pallette display" role="img" aria-label="Wood Pallette laminate sample display"></div>
+              <figcaption class="caption"><strong>Wood Pallette</strong><span>Our own range</span></figcaption>
+            </figure>
+
+            <!-- PHOTO SLOT: Modular kitchen display at Sleek Studio — shutters, countertop and tall units. Square-ish 4:5 crop. -->
+            <figure class="polaroid">
+              <div class="img-slot polaroid-photo p2" data-label="Modular kitchens display" role="img" aria-label="Modular kitchen display in sage green and cream"></div>
+              <figcaption class="caption"><strong>Modular kitchens</strong><span>Sleek Studio</span></figcaption>
+            </figure>
+
+            <!-- PHOTO SLOT: Door locks & handles close-up — lever handle on a dark door, brass or matte finish. Square-ish 4:5 crop. -->
+            <figure class="polaroid">
+              <div class="img-slot polaroid-photo p3" data-label="Door locks and handles display" role="img" aria-label="Brass lever handle on a dark door">
+                <svg viewBox="0 0 300 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="phDoor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34302b"/><stop offset="1" stop-color="#141312"/></linearGradient>
+                    <linearGradient id="phBrass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e3b8"/><stop offset=".5" stop-color="#c9a24b"/><stop offset="1" stop-color="#7e5b21"/></linearGradient>
+                  </defs>
+                  <rect width="300" height="340" fill="url(#phDoor)"/>
+                  <rect x="38" y="36" width="224" height="268" rx="4" fill="#1c1d1f" stroke="#3d3e40" stroke-width="1.5"/>
+                  <rect x="56" y="54" width="188" height="232" rx="3" fill="#242527" stroke="#c9a24b" stroke-opacity=".22"/>
+                  <path d="M150 54v232" stroke="#161718" stroke-width="2"/>
+                  <circle cx="205" cy="170" r="29" fill="url(#phBrass)" stroke="#f1e3b8" stroke-opacity=".55"/>
+                  <circle cx="205" cy="170" r="30" fill="none" stroke="#c9a24b" stroke-opacity=".3" transform="translate(-30 -20)"/>
+                  <circle cx="205" cy="170" r="8" fill="#3a2b12"/>
+                  <path d="M205 170h-68c-10 0-17 6-17 15" fill="none" stroke="url(#phBrass)" stroke-width="11" stroke-linecap="round"/>
+                  <path d="M198 162c-22-5-54-4-74 6" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+                  <text x="70" y="296" fill="#c9a24b" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="2.4" opacity=".75">BRASS · MATTE · STEEL</text>
+                </svg>
+              </div>
+              <figcaption class="caption"><strong>Door locks &amp; handles</strong><span>Hardware counter</span></figcaption>
+            </figure>
+
+            <!-- PHOTO SLOT: Tiles & surfaces — stacked tile samples or a tiled feature wall. Square-ish 4:5 crop. -->
+            <figure class="polaroid">
+              <div class="img-slot polaroid-photo p4" data-label="Tiles and surfaces wall" role="img" aria-label="Tiles and surface finishes in stone and neutral tones"></div>
+              <figcaption class="caption"><strong>Tiles &amp; surfaces</strong><span>Floors · Walls</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. BRANDS MARQUEE
+         ============================================================ -->
+    <section class="brands" aria-label="Trusted brands we stock">
+      <div class="brands-inner container">
+        <span class="brands-label">Trusted brands<br>we stock</span>
+        <div class="marquee">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span class="brand-item">Kajaria</span><span class="brand-item">Somany</span><span class="brand-item">Asian Paints</span><span class="brand-item">Astral</span><span class="brand-item">Jaquar</span><span class="brand-item">Hettich</span><span class="brand-item">Godrej</span><span class="brand-item">Cera</span><span class="brand-item">Hindware</span><span class="brand-item">Dorset</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="brand-item">Kajaria</span><span class="brand-item">Somany</span><span class="brand-item">Asian Paints</span><span class="brand-item">Astral</span><span class="brand-item">Jaquar</span><span class="brand-item">Hettich</span><span class="brand-item">Godrej</span><span class="brand-item">Cera</span><span class="brand-item">Hindware</span><span class="brand-item">Dorset</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. WHY VISIT — #why-visit (the single light section)
+         ============================================================ -->
+    <section class="section why-visit" id="why-visit" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-head">
+          <div class="reveal">
+            <span class="eyebrow">Why visit</span>
+            <h2 class="h2" id="why-title">Three reasons to shop <em>in person.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          </div>
+          <p class="reveal" style="--delay:.08s">Screens show colour. Your hands, your light and your space tell the real story. Here is what a visit adds to your project.</p>
+        </div>
+
+        <div class="reasons">
+          <article class="reason reveal">
+            <span class="reason-no" aria-hidden="true">01</span>
+            <h3>See four ranges in one place</h3>
+            <p>Walk from tiles to bathroom fittings, modular kitchens, paints and door hardware without crossing town. Compare finishes, sizes and styles together, and leave with a shortlist that works as a whole for your space.</p>
+            <span class="reason-tag">One showroom, complete shortlist</span>
+          </article>
+
+          <article class="reason reveal" style="--delay:.1s">
+            <span class="reason-no" aria-hidden="true">02</span>
+            <h3>Check colours and textures in person</h3>
+            <p>Light changes everything. Hold a laminate beside a tile, see how a paint shade sits against your sample, and feel the weight of a handle before it goes into your project.</p>
+            <span class="reason-tag">Bring your samples and swatches</span>
+          </article>
+
+          <article class="reason reveal" style="--delay:.2s">
+            <span class="reason-no" aria-hidden="true">03</span>
+            <h3>Match pieces before you buy</h3>
+            <p>A brass tap should earn its place beside your basin; a handle should feel right in the hand. Our team helps you pair finishes, check measurements and plan quantities so every piece belongs in your project.</p>
+            <span class="reason-tag">Practical help, no pressure</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. WHAT WE SELL — #products
+         ============================================================ -->
+    <section class="section products" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="products-head">
+          <div class="reveal">
+            <span class="eyebrow">Explore our showrooms</span>
+            <h2 class="h2" id="products-title">What we <em>sell.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          </div>
+          <div class="products-intro reveal" style="--delay:.08s">
+            <p class="lead">Six ranges, one standard of guidance. Whether you are finishing a home, fitting out an office or sourcing for a commercial project, start here — then come and see the finishes in person.</p>
+            <div class="product-stats">
+              <div><strong>06</strong><span>Core ranges</span></div>
+              <div><strong>20+</strong><span>Trusted brands</span></div>
+              <div><strong>04</strong><span>Hosapete locations</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product accordion. On screens 1040px+ this is a horizontal expanding accordion; below 1040px it becomes a vertical accordion. -->
+        <div class="product-showcase reveal" id="productShowcase" role="group" aria-label="Product ranges — select a range to expand it">
+
+          <!-- 00 · Wood Pallette (open by default) -->
+          <article class="product-panel is-open" data-product="wood">
+            <button class="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-wood">
+              <span class="panel-index">00</span>
+              <span class="panel-rail"><span class="panel-name">Wood Pallette</span></span>
+              <span class="panel-badge">Our own brand</span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-wood">
+              <!-- PHOTO SLOT: Wood Pallette laminate display — sample folders, wood-grain shutters and swatches in oak, walnut and teak. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-wood" data-label="Wood Pallette display" role="img" aria-label="Wood Pallette laminate finishes in oak, walnut and teak tones">
+                <span class="slot-art-label" aria-hidden="true"><strong>Oak · Walnut · Teak</strong>Wood Pallette finishes</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Our own label · Surface library</span>
+                <h3>Wood Pallette</h3>
+                <p>Our own collection of decorative laminates, wood-grain finishes and interior surfaces — chosen for durability, easy maintenance and the tones that suit Indian light. Browse full-size sample folders in-store and match them with tiles, paints and hardware in one visit.</p>
+                <ul class="panel-tags" aria-label="Wood Pallette highlights"><li>Wood grains</li><li>Solid colours</li><li>Textures</li><li>Matte &amp; gloss</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to know more about Wood Pallette samples for my project.">Ask about samples <span class="arr" aria-hidden="true">↗</span></a>
+                  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Heera+Hardware+Station+Road+Hosapete" data-maps-query="Heera Hardware, Station Road, Hosapete, Karnataka" target="_blank" rel="noopener noreferrer">Get directions</a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about Wood Pallette." aria-label="Ask about Wood Pallette on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- 01 · Tiles & surfaces -->
+          <article class="product-panel" data-product="tiles">
+            <button class="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-tiles">
+              <span class="panel-index">01</span>
+              <span class="panel-rail"><span class="panel-name">Tiles &amp; surfaces</span></span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-tiles">
+              <!-- PHOTO SLOT: Tiles & surfaces — floor-to-ceiling display of vitrified tiles, marble-look slabs and outdoor tiles. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-tiles" data-label="Tiles and surfaces display" role="img" aria-label="Vitrified, ceramic and marble-look tile samples">
+                <span class="slot-art-label" aria-hidden="true"><strong>Vitrified · Ceramic · Stone</strong>Floors, walls &amp; outdoors</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Floors · Walls · Outdoors</span>
+                <h3>Tiles &amp; surfaces</h3>
+                <p>From large-format vitrified tiles and marble-look slabs to anti-skid parking tiles and elevation stone, we stock options for every room and every budget. Bring your measurements or floor plan and we will help you calculate boxes, plan layouts and match grout.</p>
+                <ul class="panel-tags" aria-label="Tile highlights"><li>Vitrified</li><li>Ceramic</li><li>Marble-look</li><li>Outdoor &amp; parking</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like help choosing tiles for my project.">Ask about tiles <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about tiles and surface finishes." aria-label="Ask about tiles on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- 02 · Bathroom fittings -->
+          <article class="product-panel" data-product="bath">
+            <button class="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-bath">
+              <span class="panel-index">02</span>
+              <span class="panel-rail"><span class="panel-name">Bathroom fittings</span></span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-bath">
+              <!-- PHOTO SLOT: Bathroom fittings — brass or chrome mixer and basin on a dark stone counter. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-bath" data-label="Bathroom fittings display" role="img" aria-label="Brass, chrome and matte black bathroom fittings">
+                <span class="slot-art-label" aria-hidden="true"><strong>Brass · Chrome · Matte</strong>Bathroom fittings</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Complete bathrooms, one counter</span>
+                <h3>Bathroom fittings</h3>
+                <p>Showers, mixers, single-lever taps, basins, closets, wellness fittings and accessories from names you know. Compare finishes — chrome, matte black, rose gold and antique brass — and check water-pressure suitability before you decide.</p>
+                <ul class="panel-tags" aria-label="Bathroom highlights"><li>Jaquar</li><li>Cera</li><li>Hindware</li><li>Sanitaryware</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like help planning bathroom fittings for my project.">Plan my bathroom <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about bathroom fittings and sanitaryware." aria-label="Ask about bathroom fittings on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- 03 · Modular kitchens -->
+          <article class="product-panel" data-product="kitchen">
+            <button class="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-kitchen">
+              <span class="panel-index">03</span>
+              <span class="panel-rail"><span class="panel-name">Modular kitchens</span></span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-kitchen">
+              <!-- PHOTO SLOT: Modular kitchen display at Sleek Studio — sage green and cream shutters with countertop. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-kitchen" data-label="Modular kitchen display" role="img" aria-label="Sage green and cream modular kitchen with warm under-cabinet lighting">
+                <span class="slot-art-label" aria-hidden="true"><strong>Sleek Studio</strong>Modular kitchens</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Sleek Studio · Kitchens &amp; storage</span>
+                <h3>Modular kitchens</h3>
+                <p>Layouts, cabinetry, countertops, shutters and the right hardware to make them last. Bring a rough sketch or your floor plan; our team helps you think through the working triangle, storage and finishes for your space. Kitchen consultations are available at Sleek Studio.</p>
+                <ul class="panel-tags" aria-label="Kitchen highlights"><li>L-shape &amp; parallel</li><li>Shutters &amp; finishes</li><li>Countertops</li><li>Hettich hardware</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to book a modular kitchen consultation at Sleek Studio.">Book a kitchen consult <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about modular kitchens at Sleek Studio." aria-label="Ask about modular kitchens on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- 04 · Paints & wall finishes -->
+          <article class="product-panel" data-product="paints">
+            <button class="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-paints">
+              <span class="panel-index">04</span>
+              <span class="panel-rail"><span class="panel-name">Paints &amp; wall finishes</span></span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-paints">
+              <!-- PHOTO SLOT: Asian Paints Colourideas studio — shade cards, colour swatches and paint tins. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-paints" data-label="Paints and wall finishes display" role="img" aria-label="Paint colour swatches in terracotta, olive, ochre and slate">
+                <span class="slot-art-label" aria-hidden="true"><strong>Colourideas</strong>Paints &amp; wall finishes</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Asian Paints Colourideas studio</span>
+                <h3>Paints &amp; wall finishes</h3>
+                <p>Thousands of shades, plus primers, putty, emulsions and textured wall finishes from trusted names. Visit Asian Paints Colourideas at our showroom to compare swatches under showroom light, get shade advice from our colour team and pick up everything for your painter in one go.</p>
+                <ul class="panel-tags" aria-label="Paint highlights"><li>Interior emulsions</li><li>Exterior coats</li><li>Textures</li><li>Wood &amp; metal finishes</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to book a colour consultation at Asian Paints Colourideas.">Book a colour consult <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about paints and wall finishes." aria-label="Ask about paints on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- 05 · Door locks & handles -->
+          <article class="product-panel" data-product="hardware">
+            <button class="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-hardware">
+              <span class="panel-index">05</span>
+              <span class="panel-rail"><span class="panel-name">Door locks &amp; handles</span></span>
+              <span class="panel-plus" aria-hidden="true"></span>
+            </button>
+            <div class="panel-content" id="panel-hardware">
+              <!-- PHOTO SLOT: Door locks & handles — brass lever handle on a dark door, plus mortise locks and cylinders. Fills the panel (portrait-ish crop, roughly 4:5 at desktop). -->
+              <figure class="img-slot product-slot slot-hardware" data-label="Door locks and handles display" role="img" aria-label="Brass lever handle and mortise locks on a dark door">
+                <span class="slot-art-label" aria-hidden="true"><strong>Mortise · Smart · Lever</strong>Door locks &amp; handles</span>
+                <span class="slot-swish" aria-hidden="true"></span>
+              </figure>
+              <div class="panel-copy">
+                <span class="panel-kicker">Security &amp; finish, hand in hand</span>
+                <h3>Door locks &amp; handles</h3>
+                <p>Mortise locks, smart locks, cylinders, hinges, tower bolts, door closers and handles in brass, steel and matte finishes. Tell us the door material, thickness and security you need, and we will match hardware that fits and feels right in the hand.</p>
+                <ul class="panel-tags" aria-label="Hardware highlights"><li>Mortise &amp; smart locks</li><li>Handles</li><li>Hinges &amp; closers</li><li>Godrej · Dorset</li></ul>
+                <div class="panel-actions">
+                  <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like help choosing door locks and handles.">Ask about hardware <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="panel-round" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about door locks and handles." aria-label="Ask about door hardware on WhatsApp"><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Krishna Palace branch: pipes & water tanks -->
+        <div class="branch-strip reveal">
+          <div>
+            <span class="mini-label">Krishna Palace branch</span>
+            <h3>Pipes &amp; water tanks</h3>
+            <p>Find <strong>Astral pipes, fittings and water tanks</strong> at our Krishna Palace branch in Hosapete — with practical help on sizes, joints and tank capacity for homes, shops, offices and commercial projects.</p>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to ask about Astral pipes, fittings and water tanks at the Krishna Palace branch.">Ask about plumbing <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. CUSTOMER REVIEWS — #reviews
+         20 reviews are rendered from js/data.js by js/main.js.
+         ============================================================ -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-head">
+          <div class="reveal">
+            <span class="eyebrow">From Google Maps</span>
+            <h2 class="h2" id="reviews-title">Customer <em>reviews.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          </div>
+          <div class="reviews-summary reveal" style="--delay:.08s">
+            <span class="rating-big" aria-hidden="true">3.6</span>
+            <div class="rating-block">
+              <span class="rating-stars" role="img" aria-label="Rated 3.6 out of 5 stars"><span class="rating-stars-fill" aria-hidden="true"></span></span>
+              <span class="rating-meta"><strong>Based on Google reviews</strong><br>20 recent reviews across our branches</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-bar reveal">
+          <span class="reviews-status" id="reviewsStatus" aria-live="polite">Showing reviews 1–8 of 20</span>
+          <div class="reviews-nav">
+            <button class="icon-btn" id="reviewsPrev" type="button" aria-label="Previous reviews" disabled><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+            <button class="icon-btn" id="reviewsNext" type="button" aria-label="Next reviews"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+          </div>
+        </div>
+        <div class="reviews-progress reveal" aria-hidden="true"><span id="reviewsProgress"></span></div>
+
+        <div class="reviews-grid" id="reviewsGrid" aria-label="Customer reviews"></div>
+        <noscript><p class="kicker" style="margin-top:20px">Please enable JavaScript to browse all 20 customer reviews, or read them on our Google Maps listing.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. MILESTONES — #milestones
+         Award copy and icons live in js/data.js; js/main.js renders them.
+         ============================================================ -->
+    <section class="section milestones" id="milestones" aria-labelledby="milestones-title">
+      <div class="container">
+        <div class="milestones-head">
+          <div class="reveal">
+            <span class="eyebrow">Since 1983</span>
+            <h2 class="h2" id="milestones-title">Milestones <em>we're proud of.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          </div>
+          <p class="milestones-note reveal" style="--delay:.08s">Recognition is a nice reminder — but the milestone that matters most is the next project we help get right. A few moments from recent years.</p>
+        </div>
+
+        <div class="milestone-shell reveal">
+          <div class="milestone-gallery">
+            <div class="milestone-bar">
+              <span class="milestone-bar-label">Recognition · 2020—2025</span>
+              <div class="milestone-nav">
+                <button class="icon-btn" id="awardPrev" type="button" aria-label="Previous award"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+                <button class="icon-btn" id="awardNext" type="button" aria-label="Next award"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+              </div>
+            </div>
+            <div class="awards-grid" id="awardsGrid" role="group" aria-label="Awards by year — select to view details"></div>
+          </div>
+
+          <div class="milestone-detail">
+            <div class="detail-body" id="awardDetail">
+              <div class="detail-top">
+                <span class="detail-count" id="awardCount">01 / 06</span>
+                <span class="detail-tag">Award showcase</span>
+              </div>
+              <div class="odo" id="awardOdo" aria-hidden="true"></div>
+              <p class="sr-only" id="awardYearSr">Year 2020</p>
+              <p class="detail-kicker" id="awardKicker">Retail excellence</p>
+              <h3 id="awardTitle">Emerging Retailer of the Year</h3>
+              <p class="detail-issuer" id="awardIssuer">Hosapete Chamber of Commerce &amp; Industry</p>
+              <p class="detail-desc" id="awardDesc">Honoured for steady growth, transparent dealings and a product mix that grew with Hosapete — from a single hardware counter to a complete tile, bath and kitchen destination.</p>
+              <div class="detail-foot">
+                <span class="stamp">Heera Hardware · Hosapete</span>
+                <button class="btn btn-gold btn-sm" id="awardViewBtn" type="button">View award <span class="arr" aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. VISIT US / CONTACT — #contact
+         ============================================================ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-head">
+          <div class="reveal">
+            <span class="eyebrow">Plan your visit</span>
+            <h2 class="h2" id="contact-title">Visit us in <em>Hosapete.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+          </div>
+          <p class="reveal" style="--delay:.08s">Four showrooms, one team, and a counter for every stage of your project. Walk in Monday to Saturday, 9:30 AM – 8:00 PM — or book a Sunday slot.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Branch cards. Address and phone details are placeholders — update them in SITE_CONFIG / below. -->
+          <div class="branch-grid">
+
+            <article class="branch-card branch-card--main reveal">
+              <div class="branch-top"><span class="branch-no" aria-hidden="true">01</span><span class="branch-pill">Flagship</span></div>
+              <h3>Heera Hardware</h3>
+              <p class="branch-tag">Main showroom · Tiles, bath, kitchens &amp; hardware</p>
+              <div class="branch-info">
+                <div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>No. 14, Station Road, near Old Bus Stand, Hosapete, Vijayanagara District, Karnataka 583201</span></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+919000000000" data-tel="text">+91 90000 00000</a></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Mon–Sat: 9:30 AM – 8:00 PM<br>Sunday: by appointment</span></div>
+              </div>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Heera+Hardware+Station+Road+Hosapete" data-maps-query="Heera Hardware, Station Road, Hosapete, Karnataka 583201" target="_blank" rel="noopener noreferrer">Get directions <span class="arr" aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="branch-card reveal" style="--delay:.08s">
+              <div class="branch-top"><span class="branch-no" aria-hidden="true">02</span><span class="branch-pill">Kitchen studio</span></div>
+              <h3>Sleek Studio</h3>
+              <p class="branch-tag">Modular kitchen studio · Design &amp; finishes</p>
+              <div class="branch-info">
+                <div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>2nd Floor, Heera Hardware, Station Road, Hosapete, Vijayanagara District, Karnataka 583201</span></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+919000000000" data-tel="text">+91 90000 00000</a></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Mon–Sat: 9:30 AM – 8:00 PM<br>Sunday: by appointment</span></div>
+              </div>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Sleek+Studio+Station+Road+Hosapete" data-maps-query="Sleek Studio, Station Road, Hosapete, Karnataka 583201" target="_blank" rel="noopener noreferrer">Get directions <span class="arr" aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="branch-card reveal" style="--delay:.12s">
+              <div class="branch-top"><span class="branch-no" aria-hidden="true">03</span><span class="branch-pill">Colour studio</span></div>
+              <h3>Asian Paints Colourideas</h3>
+              <p class="branch-tag">Paint &amp; colour studio · Shades, textures &amp; advice</p>
+              <div class="branch-info">
+                <div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>Ground Floor, Heera Hardware, Station Road, Hosapete, Vijayanagara District, Karnataka 583201</span></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+919000000000" data-tel="text">+91 90000 00000</a></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Mon–Sat: 9:30 AM – 8:00 PM<br>Sunday: by appointment</span></div>
+              </div>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Asian+Paints+Colourideas+Station+Road+Hosapete" data-maps-query="Asian Paints Colourideas, Station Road, Hosapete, Karnataka 583201" target="_blank" rel="noopener noreferrer">Get directions <span class="arr" aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="branch-card reveal" style="--delay:.16s">
+              <div class="branch-top"><span class="branch-no" aria-hidden="true">04</span><span class="branch-pill">Plumbing</span></div>
+              <h3>Krishna Palace Branch</h3>
+              <p class="branch-tag">Pipes, fittings &amp; water tanks · Astral range</p>
+              <div class="branch-info">
+                <div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>Krishna Palace Road, Hosapete, Vijayanagara District, Karnataka 583201</span></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+919000000000" data-tel="text">+91 90000 00000</a></div>
+                <div><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Mon–Sat: 9:30 AM – 8:00 PM<br>Sunday: by appointment</span></div>
+              </div>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Heera+Hardware+Krishna+Palace+Road+Hosapete" data-maps-query="Heera Hardware Krishna Palace Branch, Krishna Palace Road, Hosapete, Karnataka" target="_blank" rel="noopener noreferrer">Get directions <span class="arr" aria-hidden="true">↗</span></a>
+            </article>
+
+          </div>
+
+          <div class="contact-right">
+            <!-- Stylised map illustration (not to scale). The "Open in Google Maps" button uses the live maps URL. -->
+            <div class="contact-map-wrap reveal">
+              <!-- PHOTO SLOT / MAP: replace this inline SVG with an embedded Google Map (16:7 landscape) if preferred. -->
+              <figure class="img-slot contact-map" data-label="Showroom location map" role="img" aria-label="Stylised map of Hosapete showing Heera Hardware, Sleek Studio, Asian Paints Colourideas and the Krishna Palace branch">
+                <svg viewBox="0 0 800 365" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="mpBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1e20"/><stop offset="1" stop-color="#0f1112"/></linearGradient>
+                    <pattern id="mpDots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#2d3134"/></pattern>
+                    <linearGradient id="mpWater" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#273c40"/><stop offset="1" stop-color="#182628"/></linearGradient>
+                    <filter id="mpGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+                  </defs>
+                  <rect width="800" height="365" fill="url(#mpBg)"/>
+                  <rect width="800" height="365" fill="url(#mpDots)"/>
+                  <path d="M66 190l90-26 55 34-18 56-92 6zM610 40l94-18 62 48-26 64-102 6zM190 46l80-14 24 54-76 18z" fill="#192320" stroke="#2a3832"/>
+                  <path d="M-20 316C120 292 220 338 330 322S560 286 690 318s90 12 140 2v56H-20Z" fill="url(#mpWater)" opacity=".9"/>
+                  <g fill="none" stroke="#25292c" stroke-width="4">
+                    <path d="M0 70H800M0 170H800M0 248H800M110 0V365M650 0V365M430 0L410 365M250 20L290 340M560 10L600 300"/>
+                  </g>
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M-20 134C140 122 250 150 400 138S660 104 830 128" stroke="#3d4144" stroke-width="22"/>
+                    <path d="M-20 134C140 122 250 150 400 138S660 104 830 128" stroke="#c9a24b" stroke-opacity=".24" stroke-width="1.5" stroke-dasharray="2 10"/>
+                    <path d="M330-20C318 100 338 220 300 390" stroke="#363a3d" stroke-width="18"/>
+                    <path d="M330-20C318 100 338 220 300 390" stroke="#c9a24b" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="2 10"/>
+                    <path d="M-20 292C150 262 280 286 420 276S690 250 830 272" stroke="#34383b" stroke-width="14"/>
+                  </g>
+                  <g font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#73787b">
+                    <text x="46" y="126" transform="rotate(-3 46 126)">STATION ROAD</text>
+                    <text x="354" y="214" transform="rotate(84 354 214)">KRISHNA PALACE ROAD</text>
+                    <text x="588" y="262">PATEL NAGAR</text>
+                    <text x="588" y="112">SHOWROOM DISTRICT</text>
+                  </g>
+                  <g font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f1e3b8">
+                    <g transform="translate(470 138)">
+                      <circle r="25" fill="#c9a24b" opacity=".35" filter="url(#mpGlow)"/>
+                      <circle r="15" fill="#c9a24b" stroke="#f1e3b8" stroke-width="2"/>
+                      <circle r="4.5" fill="#151007"/>
+                      <text x="23" y="4" paint-order="stroke" stroke="#111213" stroke-width="4" stroke-linejoin="round">Heera Hardware · Main</text>
+                    </g>
+                    <g transform="translate(300 270)">
+                      <circle r="18" fill="#c9a24b" opacity=".25" filter="url(#mpGlow)"/>
+                      <circle r="10.5" fill="#1a1b1c" stroke="#c9a24b" stroke-width="2.5"/>
+                      <circle r="3.2" fill="#c9a24b"/>
+                      <text x="16" y="4" paint-order="stroke" stroke="#111213" stroke-width="4" stroke-linejoin="round">Sleek Studio</text>
+                    </g>
+                    <g transform="translate(590 262)">
+                      <circle r="10.5" fill="#1a1b1c" stroke="#c9a24b" stroke-width="2.5"/>
+                      <circle r="3.2" fill="#c9a24b"/>
+                      <text x="16" y="4" paint-order="stroke" stroke="#111213" stroke-width="4" stroke-linejoin="round">Colourideas</text>
+                    </g>
+                    <g transform="translate(312 92)">
+                      <circle r="10.5" fill="#1a1b1c" stroke="#c9a24b" stroke-width="2.5"/>
+                      <circle r="3.2" fill="#c9a24b"/>
+                      <text x="16" y="-8" paint-order="stroke" stroke="#111213" stroke-width="4" stroke-linejoin="round">Krishna Palace</text>
+                    </g>
+                  </g>
+                  <g transform="translate(752 300)" fill="none" stroke="#c9a24b" stroke-opacity=".55">
+                    <circle r="18"/>
+                    <path d="M0-11 4 4 0 1-4 4Z" fill="#c9a24b" fill-opacity=".6" stroke="none"/>
+                    <text x="-4" y="-23" font-family="Arial, sans-serif" font-size="10" fill="#c9a24b" stroke="none">N</text>
+                  </g>
+                </svg>
+                <figcaption class="slot-note">Location map · illustration</figcaption>
+              </figure>
+              <span class="map-label">Hosapete · Karnataka</span>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Heera+Hardware+Hosapete" data-maps-query="Heera Hardware, Station Road, Hosapete, Karnataka" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <!-- Consultation form: on submit it opens WhatsApp with a prefilled message. -->
+            <form class="consult-card reveal" id="consultForm" style="--delay:.08s" aria-labelledby="consult-title">
+              <div class="consult-head">
+                <div>
+                  <span class="mini-label">Book a visit</span>
+                  <h3 id="consult-title">Book a Consultation</h3>
+                </div>
+                <p>Tell us what you are planning. We will reply on WhatsApp with a time that suits.</p>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="cf-name">Name</label>
+                  <input id="cf-name" name="name" type="text" placeholder="Your full name" autocomplete="name" maxlength="80" required>
+                </div>
+                <div class="field">
+                  <label for="cf-phone">Phone / WhatsApp</label>
+                  <input id="cf-phone" name="phone" type="tel" inputmode="tel" placeholder="+91 90000 00000" autocomplete="tel" maxlength="20" required>
+                </div>
+                <div class="field field--full">
+                  <label for="cf-interest">I'm interested in</label>
+                  <select id="cf-interest" name="interest" required>
+                    <option value="" selected disabled>Select a range or service</option>
+                    <option value="Tiles &amp; surfaces">Tiles &amp; surfaces</option>
+                    <option value="Bathroom fittings">Bathroom fittings</option>
+                    <option value="Modular kitchens (Sleek Studio)">Modular kitchens (Sleek Studio)</option>
+                    <option value="Paints &amp; wall finishes (Colourideas)">Paints &amp; wall finishes (Colourideas)</option>
+                    <option value="Door locks &amp; handles">Door locks &amp; handles</option>
+                    <option value="Pipes, fittings &amp; water tanks">Pipes, fittings &amp; water tanks</option>
+                    <option value="Wood Pallette surfaces">Wood Pallette surfaces</option>
+                    <option value="A complete project / multiple ranges">A complete project / multiple ranges</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="cf-message">Tell us about your project <span class="opt">(optional)</span></label>
+                  <textarea id="cf-message" name="message" rows="3" placeholder="e.g. 3BHK flooring, office reception wall tiles, kitchen refit, shop plumbing…" maxlength="600"></textarea>
+                </div>
+              </div>
+              <div class="form-foot">
+                <button class="btn btn-gold" type="submit">Send on WhatsApp <span class="arr" aria-hidden="true">↗</span></button>
+                <p class="form-note">Opens WhatsApp with your message ready to send. Nothing is stored on this website.</p>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. FINAL CTA BAND
+         ============================================================ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner reveal">
+        <span class="cta-eyebrow">Since 1983 · Hosapete</span>
+        <h2 id="cta-title">Visit the showroom. Touch the finish. Choose with confidence.</h2>
+        <p>Bring your plan, your swatch or just an idea — our team will help you take the next step for your space.</p>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to visit the showroom and discuss my project.">WhatsApp us <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ink-outline" href="tel:+919000000000" data-tel>Call now <span aria-hidden="true">·</span> +91 90000 00000</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. FAQ
+         ============================================================ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-intro reveal">
+            <span class="eyebrow">Good to know</span>
+            <h2 class="h2" id="faq-title">Questions, <em>answered.</em><span class="rule-draw" aria-hidden="true"></span></h2>
+            <p>Can't find what you are looking for? Message us on WhatsApp — a real person from the showroom will get back to you during opening hours.</p>
+            <a class="btn btn-outline" href="https://wa.me/" data-wa="Hello Heera Hardware! I have a question about my project.">Ask us on WhatsApp <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="faq-list reveal" style="--delay:.08s">
+            <div class="faq-item is-open">
+              <h3><button class="faq-q" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1">Do you offer free delivery?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" aria-hidden="false"><div><div class="faq-a-inner"><p>Delivery is free on qualifying orders within Hosapete city limits — your salesperson will confirm the order value and delivery window before you pay. For larger orders and sites across Vijayanagara district, we arrange transport at a nominal charge based on quantity, weight and distance. Outstation and factory-direct dispatches are coordinated case by case.</p></div></div></div>
+            </div>
+
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">Can I get samples to take home or to my site?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" aria-hidden="true"><div><div class="faq-a-inner"><p>Yes. You can take away tile, laminate and paint swatches to compare in your own light, and we can lend larger sample pieces for kitchens and countertops on request. A small refundable deposit may apply to bigger samples. Bring a photo of your existing floor or door if you would like us to shortlist shades before you visit.</p></div></div></div>
+            </div>
+
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">Do you do site visits?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" aria-hidden="true"><div><div class="faq-a-inner"><p>For modular kitchens, larger tile layouts and project enquiries, our team can visit your site in and around Hosapete to take measurements, check access and understand the space. Site visits are scheduled by appointment, so message us with your location, scope and preferred day and we will confirm a slot.</p></div></div></div>
+            </div>
+
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">Which brands do you stock?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" aria-hidden="true"><div><div class="faq-a-inner"><p>Our shelves include Kajaria and Somany in tiles; Jaquar, Cera and Hindware in bathroom fittings; Hettich and Godrej in kitchen and door hardware; Asian Paints and Colourideas in paints; Astral in pipes, fittings and water tanks; Dorset in locks and handles — plus our own Wood Pallette surfaces. Stock varies by branch, so ask us and we will check availability before you travel.</p></div></div></div>
+            </div>
+
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">Do you help with kitchen design?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" aria-hidden="true"><div><div class="faq-a-inner"><p>Yes. Sleek Studio, our modular kitchen studio, helps with layouts, ergonomics, storage, countertops, shutters and appliance planning. Bring your floor plan or a rough sketch and a budget range; we will guide you from concept to a quotable design, then coordinate the materials and hardware from our range.</p></div></div></div>
+            </div>
+
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">What are your timings?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" aria-hidden="true"><div><div class="faq-a-inner"><p>Our showrooms are open Monday to Saturday, 9:30 AM to 8:00 PM. On Sundays we meet customers by appointment only, for consultations and site visits. To book a Sunday slot, message us on WhatsApp by Saturday evening and we will confirm a time.</p></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       12. FOOTER
+       ============================================================ -->
+  <footer class="site-footer" id="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-topbar">
+        <nav aria-label="Footer shortcuts">
+          <a href="#top">Home</a><span class="dot" aria-hidden="true"></span>
+          <a href="#contact">Book a Consultation</a><span class="dot" aria-hidden="true"></span>
+          <a href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to speak with the showroom team.">WhatsApp us</a><span class="dot" aria-hidden="true"></span>
+          <a href="#contact">Visit us</a>
+        </nav>
+        <span class="since">Since 1983</span>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Heera Hardware — back to top">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <strong>HEERA HARDWARE</strong>
+              <span class="brand-sub">Tiles · Bath · Kitchens · Since 1983</span>
+            </span>
+          </a>
+          <p class="footer-about">Since 1983, Heera Hardware has helped shape residential and commercial spaces across Hosapete — supplying tiles, bathroom fittings, modular kitchens, paints and door hardware under one roof, with advice you can build on.</p>
+          <p class="footer-est">Family-run · <span data-years>43</span> years of trust<br>Est. 1983 · Hosapete, Karnataka</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#about-us">About us</a></li>
+            <li><a href="#our-story">Our story</a></li>
+            <li><a href="#what-we-stand-for">What we stand for</a></li>
+            <li><a href="#why-visit">Why visit</a></li>
+            <li><a href="#reviews">Customer reviews</a></li>
+            <li><a href="#milestones">Milestones</a></li>
+            <li><a href="#contact">Contact &amp; visit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>What we sell</h3>
+          <ul>
+            <li><a href="#products">Wood Pallette</a></li>
+            <li><a href="#products">Tiles &amp; surfaces</a></li>
+            <li><a href="#products">Bathroom fittings</a></li>
+            <li><a href="#products">Modular kitchens</a></li>
+            <li><a href="#products">Paints &amp; wall finishes</a></li>
+            <li><a href="#products">Door locks &amp; handles</a></li>
+            <li><a href="#products">Pipes &amp; water tanks</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h3>Visit &amp; contact</h3>
+          <address data-address>Station Road, Hosapete, Vijayanagara District, Karnataka 583201</address>
+          <p><strong>Call</strong><a href="tel:+919000000000" data-tel="text">+91 90000 00000</a></p>
+          <p><strong>Email</strong><a href="mailto:hello@heerahardware.in" data-email>hello@heerahardware.in</a></p>
+          <p><strong>Hours</strong>Mon–Sat: 9:30 AM – 8:00 PM<br>Sunday: by appointment</p>
+          <div class="socials" aria-label="Social links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Heera Hardware on Instagram (placeholder link)"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Heera Hardware on Facebook (placeholder link)"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Heera Hardware on YouTube (placeholder link)"><svg class="icon" aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+            <a href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to speak with the showroom team." aria-label="Chat with Heera Hardware on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Heera+Hardware+Hosapete" data-maps-query="Heera Hardware, Station Road, Hosapete, Karnataka" target="_blank" rel="noopener noreferrer" aria-label="Heera Hardware on Google Maps"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">
+        <div class="fw-line"><span>HEERA</span><span>HARDWARE</span></div>
+        <div class="fw-reflection"><span>HEERA</span><span>HARDWARE</span></div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Heera Hardware. All rights reserved.</span>
+        <span class="made">Designed with care in Hosapete <span class="dot" aria-hidden="true"></span> Est. 1983</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp + back-to-top -->
+  <a class="float-wa" href="https://wa.me/" data-wa="Hello Heera Hardware! I'd like to enquire about my project." aria-label="Chat with Heera Hardware on WhatsApp">
+    <span class="float-wa-label" aria-hidden="true">Chat with us</span>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  </a>
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-chevron-up"></use></svg>
+  </button>
+
+  <!-- ============================================================
+       AWARD LIGHTBOX (opened by "View award" or clicking the selected thumbnail again)
+       ============================================================ -->
+  <div class="lightbox" id="awardLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-panel" role="document">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close award viewer">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <!-- PHOTO SLOT: full-size award photo / certificate (landscape 16:9). JS fills this with the same award artwork shown in the thumbnail. -->
+      <div class="lightbox-art img-slot" id="lightboxArt" data-label="Award photo" role="img" aria-label="Award artwork"></div>
+      <div class="lightbox-foot">
+        <div class="lightbox-copy">
+          <span class="l-kicker" id="lightboxKicker">Award 01 of 06 · 2020</span>
+          <h3 id="lightboxTitle">Emerging Retailer of the Year</h3>
+          <p id="lightboxCaption">Hosapete Chamber of Commerce &amp; Industry</p>
+        </div>
+        <div class="lightbox-nav">
+          <button class="icon-btn" id="lightboxPrev" type="button" aria-label="Previous award"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg></button>
+          <span class="lightbox-count" id="lightboxCount" aria-hidden="true">01 / 06</span>
+          <button class="icon-btn" id="lightboxNext" type="button" aria-label="Next award"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Content data, then behaviour -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
